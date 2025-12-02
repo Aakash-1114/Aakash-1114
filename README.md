@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Aakash 👋  
 
-<!--
-**Aakash-1114/Aakash-1114** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc CS Student  
+🐍 Learning Python Programming & DSA  
+💻 Beginner Python Developer  
+🚀 3+ Projects Uploaded on GitHub  
 
-Here are some ideas to get you started:
+## 🌟 About Me
+- Currently learning *Python + Data Structures*
+- Building small logic-based projects to get stronger in coding
+- Interested in Backend and Automation
+- Exploring Git, GitHub and Open-source basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- Python  
+- Git & GitHub  
+- VS Code  
+- Basic DSA  
+- File Handling  
+
+## 📌 My Projects
+- 🎮 Number Guess Game  
+- 🔐 Random Password Generator  
+- 🧮 Calculator App  
+
+## 🚀 Current Goal
+- Solve 20 LeetCode easy problems  
+- Build 1–2 real-world Python mini projects  
+- Improve GitHub profile with more contributions  
+
+## 📫 Connect With Me
+- (Add your LinkedIn link here)
+- E-mail : aakashgupta1114@gmail.com
