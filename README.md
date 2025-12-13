@@ -29,5 +29,5 @@
 - Improve GitHub profile with more contributions  
 
 ## 📫 Connect With Me
-- (Add your LinkedIn link here)
-- E-mail : aakashgupta1114@gmail.com
+- LinkedIn : https://www.linkedin.com/in/aakash-gupta-70a3a0393/
+- E-mail : aakashgupta.1114@gmail.com
