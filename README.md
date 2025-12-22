@@ -30,4 +30,3 @@
 
 ## 📫 Connect With Me
 - LinkedIn : https://www.linkedin.com/in/aakash-gupta-70a3a0393/
-- E-mail : aakashgupta.1114@gmail.com
