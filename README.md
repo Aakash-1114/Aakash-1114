@@ -2,8 +2,11 @@
 
 🎓 B.Sc CS Student  
 🐍 Learning Python Programming & DSA  
+🐍 Learning Web Development  
 💻 Beginner Python Developer  
-🚀 3+ Projects Uploaded on GitHub  
+🚀 3+ Projects Uploaded on GitHub 
+
+---
 
 ## 🌟 About Me
 - Currently learning *Python + Data Structures*
@@ -11,17 +14,26 @@
 - Interested in Backend and Automation
 - Exploring Git, GitHub and Open-source basics
 
+--- 
+
 ## 🛠 Tech Stack
 - Python  
 - Git & GitHub  
 - VS Code  
 - Basic DSA  
-- File Handling  
+- File Handling
 
-## 📌 My Projects
+--- 
+
+## 📌 My  Current Projects
 - 🎮 Number Guess Game  
 - 🔐 Random Password Generator  
-- 🧮 Calculator App  
+- 🧮 Calculator App
+- 🌐 *Personal Bio Website (HTML)*  
+     - Multi-page website (Home, About, Contact)
+     - Built using only HTML for structure practice
+ 
+--- 
 
 ## 🚀 Current Goal
 - Solve 20 LeetCode easy problems  
